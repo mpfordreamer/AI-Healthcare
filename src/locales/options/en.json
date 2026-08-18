@@ -1,0 +1,21 @@
+{
+  "back": "Back to Home",
+  "logout": "Logout",
+  "language": "Language",
+  "title": "Select AI Service",
+  "subtitle": "Choose the feature you want to use today.",
+  "features": {
+    "scribe": {
+      "title": "Medical Scribe",
+      "desc": "Automate the creation of CPPT (SOAP) from consultation voice recordings into text."
+    },
+    "bpjs": {
+      "title": "BPJS Claim Checking",
+      "desc": "Automated completeness checking of hospital BPJS claim files using AI."
+    },
+    "chatbot": {
+      "title": "Medical Chatbot",
+      "desc": "Patient check-up schedule and reservation reminder system via WhatsApp/Telegram."
+    }
+  }
+}

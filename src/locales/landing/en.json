@@ -1,0 +1,43 @@
+{
+  "nav": {
+    "tryFree": "Try for Free"
+  },
+  "hero": {
+    "title": "Revolutionize Hospital & Clinic Operations with AI",
+    "subtitle": "Automate BPJS claims, smart medical scribes, and patient reminders in one integrated platform."
+  },
+  "problem": {
+    "card1": {
+      "title": "Administrative Burden",
+      "desc": "Medical staff allocate significant time for drafting medical records (SOAP/CPPT). Meanwhile, administrative staff face the burden of manual validation on high-volume BPJS claim documents."
+    },
+    "card2": {
+      "title": "Significant Impacts & Risks",
+      "desc": "Administrative errors potentially lead to BPJS claim rejections (pending). Excessive workload triggers chronic fatigue (burnout) in medical staff, which ultimately can degrade the standard of patient care quality."
+    }
+  },
+  "solution": {
+    "title": "Solution: AI Healthcare Automation",
+    "subtitle": "Ternak Automation brings smart AI-based solutions:",
+    "point1": {
+      "title": "Medical Scribe",
+      "desc": "Automate the creation of CPPT (SOAP) from consultation voice recordings into text."
+    },
+    "point2": {
+      "title": "BPJS Claim Checking",
+      "desc": "Automated completeness checking of hospital BPJS claim files using AI."
+    },
+    "point3": {
+      "title": "Medical Chatbot",
+      "desc": "Patient check-up schedule and reservation reminder system via WhatsApp/Telegram."
+    }
+  },
+  "cta": {
+    "title": "Ready to Lighten Your Operational Burden?",
+    "subtitle": "Don't let manual processes hinder your healthcare services. Start using AI now.",
+    "button": "Try for Free Now"
+  },
+  "footer": {
+    "copyright": "© 2026 Ternak Automation"
+  }
+}

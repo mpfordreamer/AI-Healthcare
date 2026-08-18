@@ -1,0 +1,17 @@
+{
+  "back": "Back to Menu",
+  "nav": {
+    "bpjs": "BPJS Claim",
+    "scribe": "Medical Scribe (CPPT)",
+    "scribeHistory": "Medical Scribe List",
+    "chatbot": "WhatsApp Reminder",
+    "knowledge": "Knowledge Base",
+    "guide": "Guide",
+    "settings": "Quota Settings"
+  },
+  "header": {
+    "toggleSidebar": "Toggle Sidebar",
+    "userDefault": "User"
+  },
+  "footer": "Made by Ternak Automation"
+}

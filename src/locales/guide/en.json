@@ -1,0 +1,42 @@
+{
+  "title": "Usage Guide (How to Use)",
+  "subtitle": "Learn how to use various AI Healthcare features.",
+  "features": {
+    "bpjs": {
+      "title": "1. BPJS Claim Document Checking",
+      "desc": "This feature is used to automatically evaluate whether patient documents meet BPJS claim requirements.",
+      "steps": [
+        "Open the <strong>Document Checking</strong> menu.",
+        "Click the upload area or drag patient document files (Max 100 pages, PDF/DOCX format).",
+        "Click the <strong>Start AI Checking</strong> button.",
+        "Wait a moment until the AI finishes extraction (OCR) and evaluation.",
+        "The system will display two things: <strong>Acceptance Status (Critical)</strong> and <strong>Clinical Suggestions (Optional)</strong>."
+      ]
+    },
+    "scribe": {
+      "title": "2. Medical Assistant (CPPT)",
+      "desc": "Use this assistant to quickly compile SOAP (Subjective, Objective, Assessment, Plan) medical records.",
+      "steps": [
+        "<strong>Text Input:</strong> Type your rough findings, and the AI will format them into a standardized SOAP format.",
+        "<strong>Voice Input:</strong> Click the microphone button and speak the patient examination results. The AI will automatically transcribe and summarize them."
+      ]
+    },
+    "radiology": {
+      "title": "3. Radiology ASR",
+      "desc": "A special feature for Radiology Specialists to dictate reading results.",
+      "steps": [
+        "Click the dictation area and start speaking (e.g., \"Infiltrates seen in the right lung apex...\").",
+        "The AI will compile the spoken sentences into a structured formal radiology report."
+      ]
+    },
+    "knowledge": {
+      "title": "4. RAG Knowledge Base Management",
+      "desc": "Use this feature to add or update BPJS rules so the AI always provides accurate answers according to the latest guidelines.",
+      "steps": [
+        "<strong>Manual Entry:</strong> If there's a short rule, you can type/paste the text directly into the form.",
+        "<strong>Upload File:</strong> If you have an official document (PDF or Excel), upload it here. The AI will chunk it and insert it into the system's brain (Vector Database).",
+        "<strong>Rule List:</strong> You can see what rules are already registered in the system."
+      ]
+    }
+  }
+}

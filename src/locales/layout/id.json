@@ -1,0 +1,17 @@
+{
+  "back": "Kembali ke Menu",
+  "nav": {
+    "bpjs": "Klaim BPJS",
+    "scribe": "Asisten Medis (CPPT)",
+    "scribeHistory": "List Medical Scribe",
+    "chatbot": "Pengingat WhatsApp",
+    "knowledge": "Basis Pengetahuan",
+    "guide": "Panduan",
+    "settings": "Pengaturan Kuota"
+  },
+  "header": {
+    "toggleSidebar": "Buka/Tutup Sidebar",
+    "userDefault": "Pengguna"
+  },
+  "footer": "Dibuat oleh Ternak Automation"
+}

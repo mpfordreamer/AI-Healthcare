@@ -1,0 +1,21 @@
+{
+  "back": "Kembali ke Beranda",
+  "logout": "Logout",
+  "language": "Bahasa",
+  "title": "Pilih Layanan AI",
+  "subtitle": "Pilih fitur yang ingin Anda gunakan hari ini.",
+  "features": {
+    "scribe": {
+      "title": "Asisten Medis",
+      "desc": "Otomatisasi pembuatan CPPT (SOAP) dari rekaman suara konsultasi menjadi teks."
+    },
+    "bpjs": {
+      "title": "Klaim BPJS",
+      "desc": "Pengecekan otomatis kelengkapan berkas klaim BPJS rumah sakit dengan AI."
+    },
+    "chatbot": {
+      "title": "Medical Chatbot",
+      "desc": "Sistem pengingat jadwal kontrol dan reservasi pasien via WhatsApp/Telegram."
+    }
+  }
+}

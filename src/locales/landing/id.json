@@ -1,0 +1,43 @@
+{
+  "nav": {
+    "tryFree": "Coba Gratis"
+  },
+  "hero": {
+    "title": "Revolusi Operasional Rumah Sakit & Klinik dengan AI",
+    "subtitle": "Otomatisasi klaim BPJS, asisten medis pintar, dan pengingat pasien dalam satu platform yang terintegrasi."
+  },
+  "problem": {
+    "card1": {
+      "title": "Beban Administratif",
+      "desc": "Tenaga medis mengalokasikan porsi waktu yang signifikan untuk penyusunan rekam medis (CPPT). Sementara itu, staf administrasi menghadapi beban validasi manual pada dokumen klaim BPJS bervolume tinggi."
+    },
+    "card2": {
+      "title": "Risiko & Dampak Signifikan",
+      "desc": "Kekeliruan administratif berpotensi menyebabkan penolakan klaim BPJS (pending). Beban kerja berlebih memicu kelelahan kronis (burnout) pada staf medis, yang pada akhirnya dapat mendegradasi standar kualitas pelayanan."
+    }
+  },
+  "solution": {
+    "title": "Solusi: AI Healthcare Automation",
+    "subtitle": "Ternak Automation menghadirkan solusi cerdas berbasis AI:",
+    "point1": {
+      "title": "Asisten Medis",
+      "desc": "Otomatisasi pembuatan CPPT (SOAP) dari rekaman suara konsultasi menjadi teks."
+    },
+    "point2": {
+      "title": "Klaim BPJS",
+      "desc": "Pengecekan otomatis kelengkapan berkas klaim BPJS rumah sakit dengan AI."
+    },
+    "point3": {
+      "title": "Medical Chatbot",
+      "desc": "Sistem pengingat jadwal kontrol dan reservasi pasien via WhatsApp/Telegram."
+    }
+  },
+  "cta": {
+    "title": "Siap Meringankan Beban Operasional Anda?",
+    "subtitle": "Jangan biarkan proses manual menghambat pelayanan kesehatan. Mulai gunakan AI sekarang.",
+    "button": "Coba Gratis Sekarang"
+  },
+  "footer": {
+    "copyright": "© 2026 Ternak Automation"
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "title": "Panduan Penggunaan (How to Use)",
+  "subtitle": "Pelajari cara menggunakan berbagai fitur AI Healthcare.",
+  "features": {
+    "bpjs": {
+      "title": "1. Pengecekan Dokumen Klaim BPJS",
+      "desc": "Fitur ini digunakan untuk mengevaluasi apakah dokumen pasien sudah memenuhi syarat klaim BPJS secara otomatis.",
+      "steps": [
+        "Buka menu <strong>Pengecekan Dokumen</strong>.",
+        "Klik area unggah atau seret file dokumen pasien (Maksimal 100 halaman, format PDF/DOCX).",
+        "Klik tombol <strong>Mulai Pengecekan AI</strong>.",
+        "Tunggu beberapa saat hingga AI selesai melakukan ekstraksi (OCR) dan evaluasi.",
+        "Sistem akan menampilkan dua hal: <strong>Status Penerimaan (Kritis)</strong> dan <strong>Saran Klinis (Opsional)</strong>."
+      ]
+    },
+    "scribe": {
+      "title": "2. Asisten Medis (CPPT)",
+      "desc": "Gunakan asisten ini untuk menyusun catatan rekam medis SOAP (Subjective, Objective, Assessment, Plan) dengan cepat.",
+      "steps": [
+        "<strong>Input Teks:</strong> Ketikkan temuan kasar Anda, lalu AI akan merapikannya menjadi format SOAP terstandar.",
+        "<strong>Input Suara:</strong> Klik tombol mikrofon dan bicarakan hasil pemeriksaan pasien. AI akan otomatis mentranskripsi dan merangkumnya."
+      ]
+    },
+    "radiology": {
+      "title": "3. ASR Radiologi",
+      "desc": "Fitur khusus untuk Dokter Spesialis Radiologi untuk mendikte hasil bacaan.",
+      "steps": [
+        "Klik area dikte dan mulai berbicara (contoh: \"Tampak infiltrat di apex paru kanan...\").",
+        "AI akan menyusun kalimat lisan tersebut menjadi laporan radiologi formal yang terstruktur."
+      ]
+    },
+    "knowledge": {
+      "title": "4. Manajemen Basis Pengetahuan RAG",
+      "desc": "Gunakan fitur ini untuk menambah atau memperbarui aturan BPJS agar AI selalu memberikan jawaban yang akurat sesuai pedoman terbaru.",
+      "steps": [
+        "<strong>Entri Manual:</strong> Jika ada aturan singkat, Anda bisa mengetik/menempelkan teksnya langsung di formulir.",
+        "<strong>Unggah File:</strong> Jika Anda memiliki dokumen resmi (PDF atau Excel), unggah di sini. AI akan memotong dan memasukkannya ke dalam otak sistem (Vector Database).",
+        "<strong>Daftar Aturan:</strong> Anda dapat melihat aturan apa saja yang sudah terdaftar di sistem."
+      ]
+    }
+  }
+}
